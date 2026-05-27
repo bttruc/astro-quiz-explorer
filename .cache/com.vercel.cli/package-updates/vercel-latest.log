@@ -1,0 +1,15 @@
+[2026-05-27T01:31:00.757Z] [debug] Notifying parent we're ready
+[2026-05-27T01:31:00.761Z] [debug] Received message from parent: {
+  cacheFile: '/home/user/.cache/com.vercel.cli/package-updates/vercel-latest.json',
+  distTag: 'latest',
+  name: 'vercel',
+  updateCheckInterval: 86400000
+}
+[2026-05-27T01:31:00.761Z] [debug] Disconnecting from parent
+[2026-05-27T01:31:00.766Z] [debug] Checking lock file: /home/user/.cache/com.vercel.cli/package-updates/vercel-latest.lock
+[2026-05-27T01:31:00.767Z] [debug] Initializing lock file with pid 797
+[2026-05-27T01:31:00.770Z] [debug] Fetching https://registry.npmjs.org/-/package/vercel/dist-tags
+[2026-05-27T01:31:00.911Z] [debug] Found dist tag "latest" with version "54.5.0"
+[2026-05-27T01:31:00.911Z] [debug] Writing cache file: /home/user/.cache/com.vercel.cli/package-updates/vercel-latest.json
+[2026-05-27T01:31:00.912Z] [debug] Releasing lock file: /home/user/.cache/com.vercel.cli/package-updates/vercel-latest.lock
+[2026-05-27T01:31:00.912Z] [debug] Worker finished successfully!

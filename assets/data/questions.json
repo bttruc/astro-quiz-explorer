@@ -1,0 +1,489 @@
+{
+  "meta": {
+    "version": "1.0",
+    "totalQuestions": 1000,
+    "lastUpdated": "2024-01-15",
+    "categories": [
+      "planets",
+      "stars",
+      "moons",
+      "spacecraft",
+      "galaxies",
+      "constellations",
+      "black_holes",
+      "solar_system",
+      "astronauts",
+      "exploration"
+    ]
+  },
+  "questionBank": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "difficultyScore": 1,
+      "category": "moons",
+      "stages": [1, 2, 3, 4, 5],
+      "questionType": "multiple_choice",
+      "questionText": "Vật thể lớn và sáng mà chúng ta nhìn thấy trên bầu trời đêm, bay quanh Trái Đất, gọi là gì?",
+      "options": {
+        "A": "Sao",
+        "B": "Hành tinh",
+        "C": "Mặt Trăng",
+        "D": "Sao Chổi"
+      },
+      "correctAnswer": "C",
+      "explanation": "Mặt Trăng là vệ tinh tự nhiên của Trái Đất và là vật thể sáng nhất trên bầu trời đêm!",
+      "imageUrl": null
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "difficultyScore": 1,
+      "category": "planets",
+      "stages": [1, 2, 3, 4, 5],
+      "questionType": "multiple_choice",
+      "questionText": "Chúng ta đang sống trên hành tinh nào?",
+      "options": {
+        "A": "Sao Hỏa",
+        "B": "Sao Mộc",
+        "C": "Trái Đất",
+        "D": "Sao Thổ"
+      },
+      "correctAnswer": "C",
+      "explanation": "Trái Đất là ngôi nhà của chúng ta và là hành tinh duy nhất có sự sống!",
+      "imageUrl": null
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "category": "stars",
+      "stages": [1, 2, 3, 4, 5, 6, 7, 8],
+      "questionType": "multiple_choice",
+      "questionText": "Những điểm sáng lấp lánh trên bầu trời đêm gọi là gì?",
+      "options": {
+        "A": "Máy bay",
+        "B": "Sao",
+        "C": "Đèn đường",
+        "D": "Đom đóm"
+      },
+      "correctAnswer": "B",
+      "explanation": "Sao là những quả cầu khí nóng rực cháy sáng trong bóng tối của vũ trụ!",
+      "imageUrl": null
+    },
+    {
+      "id": 4,
+      "difficulty": "easy",
+      "difficultyScore": 2,
+      "category": "solar_system",
+      "stages": [1, 2, 3, 4, 5, 6],
+      "questionType": "multiple_choice",
+      "questionText": "Có bao nhiêu hành tinh trong Hệ Mặt Trời?",
+      "options": {
+        "A": "7",
+        "B": "8",
+        "C": "9",
+        "D": "10"
+      },
+      "correctAnswer": "B",
+      "explanation": "Có 8 hành tinh: Sao Thủy, Sao Kim, Trái Đất, Sao Hỏa, Sao Mộc, Sao Thổ, Sao Thiên Vương và Sao Hải Vương.",
+      "imageUrl": null
+    },
+    {
+      "id": 5,
+      "difficulty": "easy",
+      "difficultyScore": 1,
+      "category": "planets",
+      "stages": [1, 2, 3, 4, 5, 6],
+      "questionType": "multiple_choice",
+      "questionText": "Hành tinh nào là lớn nhất trong Hệ Mặt Trời?",
+      "options": {
+        "A": "Sao Hỏa",
+        "B": "Sao Thổ",
+        "C": "Sao Mộc",
+        "D": "Trái Đất"
+      },
+      "correctAnswer": "C",
+      "explanation": "Sao Mộc là hành tinh lớn nhất! Nó lớn đến mức có thể chứa hơn 1.300 Trái Đất bên trong.",
+      "imageUrl": null
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "difficultyScore": 5,
+      "category": "planets",
+      "stages": [10, 11, 12, 13, 14, 15],
+      "questionType": "multiple_choice",
+      "questionText": "Hành tinh nào được gọi là 'Hành tinh Đỏ'?",
+      "options": {
+        "A": "Sao Thủy",
+        "B": "Sao Kim",
+        "C": "Sao Hỏa",
+        "D": "Sao Mộc"
+      },
+      "correctAnswer": "C",
+      "explanation": "Sao Hỏa được gọi là Hành tinh Đỏ vì bề mặt của nó chứa oxit sắt (rỉ sét)!",
+      "imageUrl": null
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "difficultyScore": 5,
+      "category": "planets",
+      "stages": [10, 11, 12, 13, 14, 15],
+      "questionType": "true_false",
+      "questionText": "Mặt Trời là một ngôi sao.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "correctAnswer": "A",
+      "explanation": "Đúng! Mặt Trời là một ngôi sao - ngôi sao gần Trái Đất nhất!",
+      "imageUrl": null
+    },
+    {
+      "id": 8,
+      "difficulty": "medium",
+      "difficultyScore": 4,
+      "category": "stars",
+      "stages": [15, 16, 17, 18, 19, 20],
+      "questionType": "multiple_choice",
+      "questionText": "Ngôi sao gần Trái Đất nhất (ngoài Mặt Trời) là ngôi sao nào?",
+      "options": {
+        "A": "Sirius",
+        "B": "Proxima Centauri",
+        "C": "Polaris",
+        "D": "Betelgeuse"
+      },
+      "correctAnswer": "B",
+      "explanation": "Proxima Centauri là ngôi sao gần nhất, cách khoảng 4.24 năm ánh sáng!",
+      "imageUrl": null
+    },
+    {
+      "id": 9,
+      "difficulty": "medium",
+      "difficultyScore": 6,
+      "category": "moons",
+      "stages": [18, 19, 20, 21, 22, 23],
+      "questionType": "true_false",
+      "questionText": "Mặt Trăng có nhiệt độ giống nhau vào ban ngày và ban đêm.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "correctAnswer": "B",
+      "explanation": "Sai! Mặt Trăng có nhiệt độ cực đoan: ban ngày 127°C, ban đêm -173°C.",
+      "imageUrl": null
+    },
+    {
+      "id": 10,
+      "difficulty": "medium",
+      "difficultyScore": 6,
+      "category": "spacecraft",
+      "stages": [20, 21, 22, 23, 24, 25],
+      "questionType": "multiple_choice",
+      "questionText": "Ai là người đầu tiên đặt chân lên Mặt Trăng?",
+      "options": {
+        "A": "Buzz Aldrin",
+        "B": "Neil Armstrong",
+        "C": "Yuri Gagarin",
+        "D": "John Glenn"
+      },
+      "correctAnswer": "B",
+      "explanation": "Neil Armstrong là người đầu tiên đặt chân lên Mặt Trăng vào ngày 21/7/1969.",
+      "imageUrl": null
+    },
+    {
+      "id": 11,
+      "difficulty": "hard",
+      "difficultyScore": 8,
+      "category": "galaxies",
+      "stages": [25, 26, 27, 28, 29, 30],
+      "questionType": "multiple_choice",
+      "questionText": "Dải Ngân Hà mà chúng ta đang sống là loại thiên hà nào?",
+      "options": {
+        "A": "Thiên hà elip",
+        "B": "Thiên hà không đều",
+        "C": "Thiên hà xoắn ốc",
+        "D": "Thiên hà hình thấu kính"
+      },
+      "correctAnswer": "C",
+      "explanation": "Dải Ngân Hà là thiên hà xoắn ốc với những cánh tay xoắn chứa nhiều sao!",
+      "imageUrl": null
+    },
+    {
+      "id": 12,
+      "difficulty": "hard",
+      "difficultyScore": 9,
+      "category": "black_holes",
+      "stages": [30, 31, 32, 33, 34, 35],
+      "questionType": "multiple_choice",
+      "questionText": "Hố đen (Black Hole) là gì?",
+      "options": {
+        "A": "Một lỗ trong vũ trụ dẫn đến chiều không gian khác",
+        "B": "Một vùng có lực hấp dẫn mạnh đến mức không gì thoát ra được, kể cả ánh sáng",
+        "C": "Một hành tinh rất tối không có mặt trời",
+        "D": "Một khu vực nơi các ngôi sao được sinh ra"
+      },
+      "correctAnswer": "B",
+      "explanation": "Hố đen là vùng có lực hấp dẫn cực mạnh, không gì thoát ra được kể cả ánh sáng!",
+      "imageUrl": null
+    },
+    {
+      "id": 13,
+      "difficulty": "medium",
+      "difficultyScore": 5,
+      "category": "planets",
+      "stages": [12, 13, 14, 15, 16],
+      "questionType": "multiple_choice",
+      "questionText": "Hành tinh nào có nhiều vệ tinh nhất (mặt trăng)?",
+      "options": {
+        "A": "Sao Mộc",
+        "B": "Sao Thổ",
+        "C": "Sao Hỏa",
+        "D": "Sao Thiên Vương"
+      },
+      "correctAnswer": "B",
+      "explanation": "Sao Thổ có nhiều mặt trăng nhất với hơn 140 vệ tinh được xác nhận!",
+      "imageUrl": null
+    },
+    {
+      "id": 14,
+      "difficulty": "medium",
+      "difficultyScore": 6,
+      "category": "exploration",
+      "stages": [18, 19, 20, 21, 22],
+      "questionType": "multiple_choice",
+      "questionText": "Robot thám hiểm (Rover) đầu tiên được gửi đến Sao Hỏa tên là gì?",
+      "options": {
+        "A": "Spirit",
+        "B": "Curiosity",
+        "C": "Sojourner",
+        "D": "Perseverance"
+      },
+      "correctAnswer": "C",
+      "explanation": "Sojourner là rover đầu tiên đổ bộ lên Sao Hỏa vào năm 1997.",
+      "imageUrl": null
+    },
+    {
+      "id": 15,
+      "difficulty": "hard",
+      "difficultyScore": 9,
+      "category": "constellations",
+      "stages": [28, 29, 30, 31, 32],
+      "questionType": "multiple_choice",
+      "questionText": "Chòm sao nào được gọi là 'Gấu Lớn' và chứa hình Mão (Big Dipper)?",
+      "options": {
+        "A": "Orion",
+        "B": "Cassiopeia",
+        "C": "Ursa Major",
+        "D": "Leo"
+      },
+      "correctAnswer": "C",
+      "explanation": "Ursa Major trong tiếng Latin nghĩa là 'Gấu Lớn'. Mão là một phần của chòm sao này!",
+      "imageUrl": null
+    },
+    {
+      "id": 16,
+      "difficulty": "hard",
+      "difficultyScore": 10,
+      "category": "black_holes",
+      "stages": [35, 36, 37, 38, 39, 40],
+      "questionType": "multiple_choice",
+      "questionText": "Đường biên (Event Horizon) của hố đen là gì?",
+      "options": {
+        "A": "Đường kẻ trên bề mặt hố đen",
+        "B": "Điểm không thể quay lại - không gì thoát ra được",
+        "C": "Đường bao của thiên hà",
+        "D": "Quỹ đạo của các ngôi sao gần hố đen"
+      },
+      "correctAnswer": "B",
+      "explanation": "Đường biên sự kiện là ranh giới xung quanh hố đen. Khi vượt qua, không thể quay lại!",
+      "imageUrl": null
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "difficultyScore": 5,
+      "category": "planets",
+      "stages": [14, 15, 16, 17, 18],
+      "questionType": "multiple_choice",
+      "questionText": "Hành tinh nào quay nghiêng trên trục của nó?",
+      "options": {
+        "A": "Sao Mộc",
+        "B": "Sao Thổ",
+        "C": "Sao Thiên Vương",
+        "D": "Sao Hải Vương"
+      },
+      "correctAnswer": "C",
+      "explanation": "Sao Thiên Vương quay nghiêng gần 98 độ, gần như nằm ngang!",
+      "imageUrl": null
+    },
+    {
+      "id": 18,
+      "difficulty": "hard",
+      "difficultyScore": 9,
+      "category": "galaxies",
+      "stages": [32, 33, 34, 35, 36],
+      "questionType": "multiple_choice",
+      "questionText": "Thiên hà Tiên Nữ (Andromeda) cách Dải Ngân Hà bao xa?",
+      "options": {
+        "A": "Khoảng 2.5 triệu năm ánh sáng",
+        "B": "Khoảng 10 triệu năm ánh sáng",
+        "C": "Khoảng 100 năm ánh sáng",
+        "D": "Khoảng 500 năm ánh sáng"
+      },
+      "correctAnswer": "A",
+      "explanation": "Thiên hà Tiên Nữ cách Dải Ngân Hà khoảng 2.5 triệu năm ánh sáng!",
+      "imageUrl": null
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "difficultyScore": 6,
+      "category": "stars",
+      "stages": [22, 23, 24, 25, 26],
+      "questionType": "true_false",
+      "questionText": "Mặt Trời chiếm hơn 99% khối lượng của toàn bộ Hệ Mặt Trời.",
+      "options": {
+        "A": "Đúng",
+        "B": "Sai"
+      },
+      "correctAnswer": "A",
+      "explanation": "Đúng! Mặt Trời chiếm khoảng 99.8% khối lượng của Hệ Mặt Trời.",
+      "imageUrl": null
+    },
+    {
+      "id": 20,
+      "difficulty": "hard",
+      "difficultyScore": 10,
+      "category": "solar_system",
+      "stages": [35, 36, 37, 38, 39, 40],
+      "questionType": "multiple_choice",
+      "questionText": "Đai tiểu hành tinh nằm giữa những hành tinh nào?",
+      "options": {
+        "A": "Sao Thủy và Sao Kim",
+        "B": "Sao Hỏa và Sao Mộc",
+        "C": "Sao Mộc và Sao Thổ",
+        "D": "Sao Thiên Vương và Sao Hải Vương"
+      },
+      "correctAnswer": "B",
+      "explanation": "Đai tiểu hành tinh nằm giữa Sao Hỏa và Sao Mộc, chứa hàng triệu tiểu hành tinh!",
+      "imageUrl": null
+    }
+  ],
+  "levelDefinitions": [
+    {
+      "level": 1,
+      "region": "earth_orbit",
+      "name": "Khởi Đầu",
+      "difficultyRange": [1, 2, 3],
+      "questionTypes": ["multiple_choice"],
+      "timerSeconds": 45,
+      "lifelinesAvailable": ["fifty_fifty", "time_freeze", "skip"],
+      "starsThresholds": {
+        "three": 20,
+        "two": 15,
+        "one": 10
+      },
+      "mechanics": "standard"
+    },
+    {
+      "level": 21,
+      "region": "lunar_base",
+      "name": "Hạ cánh Mặt Trăng",
+      "difficultyRange": [4, 5, 6],
+      "questionTypes": ["multiple_choice", "true_false"],
+      "timerSeconds": 30,
+      "lifelinesAvailable": ["fifty_fifty", "time_freeze", "skip"],
+      "starsThresholds": {
+        "three": 18,
+        "two": 14,
+        "one": 8
+      },
+      "mechanics": "standard"
+    },
+    {
+      "level": 41,
+      "region": "mars_mission",
+      "name": "Tiếp cận Sao Hỏa",
+      "difficultyRange": [5, 6, 7, 8],
+      "questionTypes": ["multiple_choice", "true_false", "image"],
+      "timerSeconds": 25,
+      "lifelinesAvailable": ["fifty_fifty", "skip"],
+      "starsThresholds": {
+        "three": 18,
+        "two": 14,
+        "one": 7
+      },
+      "mechanics": "standard"
+    },
+    {
+      "level": 61,
+      "region": "deep_space",
+      "name": "Đai Tiểu Hành Tinh",
+      "difficultyRange": [7, 8, 9],
+      "questionTypes": ["multiple_choice", "true_false", "image"],
+      "timerSeconds": 20,
+      "lifelinesAvailable": ["skip"],
+      "starsThresholds": {
+        "three": 17,
+        "two": 13,
+        "one": 7
+      },
+      "mechanics": "asteroid_dodge"
+    },
+    {
+      "level": 100,
+      "region": "deep_space",
+      "name": "Lõi Thiên Hà",
+      "difficultyRange": [9, 10],
+      "questionTypes": ["multiple_choice", "true_false", "image"],
+      "timerSeconds": 15,
+      "lifelinesAvailable": [],
+      "starsThresholds": {
+        "three": 19,
+        "two": 15,
+        "one": 8
+      },
+      "mechanics": "asteroid_dodge_extreme"
+    }
+  ],
+  "badges": [
+    {
+      "id": "first_steps",
+      "name": "Bước Đầu Tiên",
+      "description": "Hoàn thành cấp độ đầu tiên",
+      "icon": "rocket",
+      "condition": "complete_level_1"
+    },
+    {
+      "id": "level_10",
+      "name": "Ngôi Sao Mọc",
+      "description": "Đạt cấp độ 10",
+      "icon": "star",
+      "condition": "reach_level_10"
+    },
+    {
+      "id": "mars_pioneer",
+      "name": "Người Tiên Phong Sao Hỏa",
+      "description": "Hoàn thành tất cả cấp độ Sao Hỏa",
+      "icon": "planet",
+      "condition": "complete_region_mars"
+    },
+    {
+      "id": "perfect_run",
+      "name": "Người Hoàn Hảo",
+      "description": "Đạt 3 sao ở 10 cấp độ",
+      "icon": "trophy",
+      "condition": "three_stars_x10"
+    },
+    {
+      "id": "streak_master",
+      "name": "Bậc Thầy Chuỗi",
+      "description": "Trả lời đúng 50 câu liên tiếp",
+      "icon": "fire",
+      "condition": "streak_50"
+    }
+  ]
+}
