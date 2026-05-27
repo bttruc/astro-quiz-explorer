@@ -1,0 +1,36 @@
+{
+  "game": "Astro Quiz Explorer",
+  "version": "2.0",
+  "description": "Educational space quiz game in Vietnamese",
+  "features": [
+    "100 unlocked levels",
+    "High scores leaderboard (Top 5)",
+    "20 questions per level",
+    "3 lifelines (50:50, Freeze, Skip)",
+    "Timer with difficulty scaling",
+    "Progress saving (LocalStorage)",
+    "Confetti celebration effects",
+    "Mobile responsive design"
+  ],
+  "files": [
+    {
+      "name": "astro-quiz-standalone.html",
+      "size": "43KB",
+      "description": "Single file - no dependencies, easiest to deploy"
+    },
+    {
+      "name": "index.html",
+      "size": "69KB", 
+      "description": "Full version with external assets folder"
+    }
+  ],
+  "deployment": {
+    "method": "Upload HTML file to arena.site",
+    "steps": [
+      "1. Open arena.site dashboard",
+      "2. Create new project or site",
+      "3. Upload the HTML file",
+      "4. Deploy and get public URL"
+    ]
+  }
+}
